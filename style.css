@@ -1,0 +1,134 @@
+/* Global & Body */
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  color: #fff;
+  overflow-x: hidden;
+  position: relative;
+}
+
+/* Particle Background */
+#particles-js {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  top: 0;
+  left: 0;
+}
+
+/* Container Layout */
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 50px 20px;
+  justify-content: center;
+  align-items: flex-start;
+  animation: fadeIn 1.2s ease-out forwards;
+}
+
+h1 {
+  width: 100%;
+  text-align: center;
+  font-size: 3rem;
+  margin-bottom: 30px;
+  animation: slideDown 1s ease-out;
+}
+h2 { font-size: 1.8rem; margin-bottom: 15px; }
+
+/* Form & Preview Sections */
+.form-section, .preview-section {
+  flex: 1;
+  min-width: 300px;
+  background: rgba(0,0,0,0.6);
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+  backdrop-filter: blur(10px);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.form-section:hover, .preview-section:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.5);
+}
+
+/* Inputs & Textareas */
+input, textarea, select {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border: none;
+  border-radius: 8px;
+  outline: none;
+  font-size: 1rem;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+input:focus, textarea:focus, select:focus {
+  transform: scale(1.02);
+  box-shadow: 0 0 8px #fff;
+}
+
+/* Buttons */
+button {
+  margin-right: 10px;
+  padding: 10px 20px;
+  border: none;
+  background: #ff7e5f;
+  color: #fff;
+  font-weight: bold;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: transform 0.2s ease, background 0.3s ease;
+}
+button:hover {
+  transform: scale(1.05);
+  background: #feb47b;
+}
+
+/* Resume Preview */
+#resume-preview {
+  background: #fff;
+  color: #000;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+  font-size: 14px;
+  line-height: 1.6;
+  transition: all 0.3s ease;
+}
+
+/* Header */
+#resume-preview .header { text-align: center; }
+#resume-preview .header h3 { margin: 0; font-size: 26px; font-weight: 700; }
+#resume-preview .header p { margin: 5px 0; font-size: 14px; }
+#resume-preview .header i { margin-right: 5px; color: inherit; }
+
+/* Sections */
+.section { margin-top: 20px; }
+.section h4 { font-size: 16px; margin-bottom: 8px; color: inherit; }
+.section ul { padding-left: 20px; list-style-type: square; }
+.section p, .section li { margin: 0 0 5px 0; }
+
+/* Color Themes */
+.theme1 { --primary-color: #ff7e5f; }
+.theme2 { --primary-color: #1abc9c; }
+.theme3 { --primary-color: #e74c3c; }
+
+#resume-preview.theme1 .header i, #resume-preview.theme1 .section h4 { color: #ff7e5f; }
+#resume-preview.theme2 .header i, #resume-preview.theme2 .section h4 { color: #1abc9c; }
+#resume-preview.theme3 .header i, #resume-preview.theme3 .section h4 { color: #e74c3c; }
+
+/* Animations */
+@keyframes fadeIn { from {opacity:0; transform:translateY(20px);} to {opacity:1; transform:translateY(0);} }
+@keyframes slideDown { from {opacity:0; transform:translateY(-50px);} to {opacity:1; transform:translateY(0);} }
+
+/* PDF Print Formatting */
+@media print {
+  body { background: #fff; color: #000; }
+  #particles-js, .form-section, h1, h2, select, button { display: none; }
+  #resume-preview { box-shadow: none; padding: 0; margin: 0; }
+}
