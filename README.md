@@ -90,4 +90,6 @@ Experience
 
 ---
 
-## 🌐 Live Demo(https://mrhimanshu0207.github.io/Resume-Builder/)
+## 🌐 Live Demo
+
+[Click here to try the app](https://mrhimanshu0207.github.io/Resume-Builder/)
