@@ -90,7 +90,4 @@ Experience
 
 ---
 
-🌐 Live Demo
-
-Click below to access the live version of the Resume Builder:
-https://mrhimanshu0207.github.io/Resume-Builder/
+🌐 Live Demo(https://mrhimanshu0207.github.io/Resume-Builder/)
