@@ -92,4 +92,4 @@ Experience
 
 ## 🌐 Live Demo
 
-[Click here to try the app](https://mrhimanshu0207.github.io/Resume-Builder/)
+[Click to access the live version of the Resume Builder:](https://mrhimanshu0207.github.io/Resume-Builder/)
