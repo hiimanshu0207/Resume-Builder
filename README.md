@@ -19,7 +19,6 @@ Responsive Design: Optimized for both desktop and mobile devices.
 Modern Aesthetics: Animated backgrounds and smooth transitions enhance the user interface.
 
 
-
 ---
 
 🛠️ Technologies Used
