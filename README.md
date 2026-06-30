@@ -4,7 +4,6 @@ Resume Builder
 
 The Resume Builder is an interactive web application designed to help users create professional resumes effortlessly. It features a live preview, customizable themes, and the ability to export the resume as a high-quality PDF. The application is built using HTML, CSS, and JavaScript, ensuring a smooth and responsive user experience.
 
-
 ---
 
 🚀 Features
